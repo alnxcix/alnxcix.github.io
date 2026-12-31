@@ -1,0 +1,10 @@
+{
+  "name": "Allen Nidoy — Software Engineer",
+  "short_name": "Allen Nidoy",
+  "description": "Software engineer in Quezon City, Philippines.",
+  "start_url": "/",
+  "display": "standalone",
+  "background_color": "#f1f2ef",
+  "theme_color": "#f1f2ef",
+  "icons": [{ "src": "/favicon.svg", "type": "image/svg+xml", "sizes": "any" }]
+}
