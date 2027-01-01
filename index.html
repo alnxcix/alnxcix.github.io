@@ -22,28 +22,35 @@
       content="Software engineer in Quezon City, Philippines. Frontend, mostly React."
     />
     <meta property="og:url" content="https://alnxcix.github.io/" />
+    <meta property="og:image" content="https://alnxcix.github.io/og.png" />
+    <meta property="og:image:width" content="1200" />
+    <meta property="og:image:height" content="630" />
+    <meta
+      property="og:image:alt"
+      content="Allen Nidoy, Software Engineer, beside a dithered portrait"
+    />
     <meta name="twitter:card" content="summary_large_image" />
 
     <script>
       // Resolve the theme before first paint so there is no flash.
       // Storage can throw in private mode — never let that block render.
-      (function () {
+      (() => {
         try {
-          var saved = localStorage.getItem('theme');
-          var dark =
+          const saved = localStorage.getItem('theme');
+          const dark =
             saved === 'dark' ||
             (!saved && window.matchMedia('(prefers-color-scheme: dark)').matches);
           if (dark) document.documentElement.classList.add('dark');
-        } catch (e) {
+        } catch {
           /* no-op */
         }
       })();
     </script>
-    <script type="module" crossorigin src="/assets/index-Bqf_CHHX.js"></script>
+    <script type="module" crossorigin src="/assets/index-CiQPtBo2.js"></script>
     <link rel="modulepreload" crossorigin href="/assets/rolldown-runtime-CbXtAM7H.js">
     <link rel="modulepreload" crossorigin href="/assets/react-DjX0U0Iu.js">
     <link rel="modulepreload" crossorigin href="/assets/router-BEWVNoOZ.js">
-    <link rel="stylesheet" crossorigin href="/assets/index-CaqHR9-e.css">
+    <link rel="stylesheet" crossorigin href="/assets/index-D405N1pA.css">
   </head>
   <body>
     <noscript>
